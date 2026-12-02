@@ -1,0 +1,48 @@
+# Visual Studio cache / user files
+.vs/
+_vs_cache_backup/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.bsc
+*.ipch
+*.aps
+*.pch
+*.idb
+*.tlog
+*.log
+*.lastbuildstate
+*.cache
+
+# Build outputs
+x64/
+Win32/
+Debug/
+Release/
+obj/
+**/x64/
+**/Win32/
+**/Debug/
+**/Release/
+**/obj/
+
+# Binaries / debug files
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.obj
+
+# Old AI implementation, keep local only
+_ai_version_backup/
+
+# Local save (if added later)
+save.txt
+
+# OS files
+Thumbs.db
+Desktop.ini
