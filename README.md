@@ -51,12 +51,12 @@
 ## 构建和运行
 
 1. 关闭所有旧 VS 窗口。
-2. 打开 **`D:\C_support\PlantVsZombies.sln`**（这个解决方案在项目外，会使用新的 `.vs` 缓存，不依赖当前被占用的 `Project1\.vs`）。
+2. 打开仓库根目录的 **`PlantVsZombies.sln`**（或者 `Project1.sln`）。
 3. 选择 `x64` + `Debug`。
 4. 重新生成。
 5. 直接 F5 运行；调试工作目录已经设为工程目录，资源路径是 `assets/...`。
 
-项目内也有一份 `D:\C_support\Project1\PlantVsZombies.sln`，但如果你现在打开 VS 仍报错，优先用项目外那份。
+仓库里也有 `Project1/PlantVsZombies.sln`，如果根目录解决方案打不开，可以用它。
 
 已实际编译通过，四个配置都在项目内：
 - `x64 Debug`：`Project1/x64/Debug/植物大战僵尸.exe`
@@ -68,12 +68,11 @@
 
 1. 关闭所有 VS 窗口（包括后台残留的 `devenv`）。
 2. 不要点最近列表里的旧路径（之前工程从 `G:` 盘移过来，最近列表可能还指向旧位置）。
-3. 用 VS 的“打开项目或解决方案”，直接粘贴：
-   `D:\C_support\PlantVsZombies.sln`
-4. 如果还不行，关闭 VS 后把 `D:\C_support\Project1\.vs` 整个删掉，再打开上面的 `.sln`。也可以直接打开项目文件：
-   `D:\C_support\Project1\Project1\Project1.vcxproj`
+3. 用 VS 的“打开项目或解决方案”，直接粘贴仓库根目录的 `PlantVsZombies.sln`。
+4. 如果还不行，关闭 VS 后把仓库根目录的 `.vs` 整个删掉，再打开上面的 `.sln`。也可以直接打开项目文件：
+   `Project1\Project1.vcxproj`
 
-`.vs` 是 VS 的缓存，不是源码；删掉只会丢失窗口布局和 Class View 缓存，不会丢代码。当前 `.vs` 被 VS 进程占用，程序无法自动删，需要你在 VS 关闭后手动删。
+`.vs` 是 VS 的缓存，不是源码；删掉只会丢失窗口布局和 Class View 缓存，不会丢代码。
 
 ## 资源说明
 
